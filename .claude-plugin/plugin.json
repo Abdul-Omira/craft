@@ -1,0 +1,11 @@
+{
+  "name": "craft",
+  "description": "Behavioral guidelines for disciplined coding: think before coding, prefer simplicity, make surgical changes, and define verifiable success criteria.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Abdul-Omira"
+  },
+  "license": "MIT",
+  "keywords": ["guidelines", "best-practices", "coding", "discipline", "craft"],
+  "skills": ["./skills/craft"]
+}
